@@ -7,3 +7,12 @@ dist/
 *.spec
 assets/app.ico
 LSB Steganography.lnk
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/

@@ -1,5 +1,14 @@
 # LSB Steganography
 
+![Python](https://img.shields.io/badge/Python_3.10+-3776AB?logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-555555)
+![Pillow](https://img.shields.io/badge/Pillow-11557C)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![AES-256-GCM](https://img.shields.io/badge/encryption-AES--256--GCM-6A1B9A)
+![Poetry](https://img.shields.io/badge/Poetry-60A5FA?logo=poetry&logoColor=white)
+![pytest](https://img.shields.io/badge/tested_with-pytest-0A9EDC?logo=pytest&logoColor=white)
+![Windows](https://img.shields.io/badge/platform-Windows-0078D6)
+
 Hide a message or a whole file inside a picture, then get it back later. The app
 is a Windows XP–style dialog, and the original command-line scripts still work.
 
